@@ -1,0 +1,17 @@
+6c5f245b20939326ffe5463239f2637330338a244e8493cfc84585ae3480034d  attachments/AI判词0.pdf
+990fec8d0715e62c99c09db59f4457f1c3e72cd61faec9f0c7bcdf067053c382  attachments/AI判词1.pdf
+769716913b4dfa4d0858fb998a3810e5ae30db6a9a027527c5c1d5509f7b3710  attachments/AI判词2.pdf
+b52e72bd9406f71a0205b48ee25bd3415dc33295b473cdb0ff618052fb750b10  attachments/AI判词3.pdf
+629ed4281e66ffd9bbadfadd617446dc417321ff701b054b622f5e98c8e9d1d2  attachments/AI判词4.pdf
+295c59fd4840776c7bb7056166a4f52f6c579650c7c5113ffc496014a0227120  attachments/AI判词5.pdf
+
+# ----------------------------------------------------------------------
+# ENGLISH PDF DEBT LEDGER — 挂账区 (two entries, hard prerequisite for rows)
+# ----------------------------------------------------------------------
+# V0-EN  Judgment 0 English PDF — NOT PRESENT. Priority: FIRST. Hard
+#        prerequisite: any future row anchoring into Judgment 0 4.3/4.4/6
+#        requires the English statement to be pinned. Chinese PDF above is
+#        authoritative until the translation is registered.
+# V1-5-EN Judgments 1-5 English PDFs — NOT PRESENT. Lower priority; required
+#        before row batches that anchor into those volumes.
+# Status: no row batch in this repository until V0-EN is discharged.
